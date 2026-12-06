@@ -1,4 +1,4 @@
-VERSION=v2 (06/12 13:24)
+VERSION=v3 (06/12 13:28)
 # Format: FILE|RelativePath|SHA256|DownloadURL_Or_RelativePath
 FILE|MiniLauncher.exe|7824b375276bc02faf76365495b7f0d956e46ced88b21ee9f1ebadea77e1bc4c|files/MiniLauncher.exe
 FILE|NineDragons_tab3.exe|b406a365191fa400c621b927fca1196b691d46e9fd4b7a2048ac949040648351|files/NineDragons_tab3.exe
