@@ -41,6 +41,7 @@ def main():
 
     lines = [
         f"VERSION={ver_label}",
+        f"REV={seq}",
         "# Format: FILE|RelativePath|SHA256|DownloadURL_Or_RelativePath"
     ]
 
