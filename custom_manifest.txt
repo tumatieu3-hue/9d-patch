@@ -1,6 +1,6 @@
 VERSION=v1 (06/12 13:37)
 # Format: FILE|RelativePath|SHA256|DownloadURL_Or_RelativePath
-FILE|MiniLauncher.exe|14a3ca8a6f7f40a71d817b19b898e3a24eac3e4107e3f9e5b557ff4611429a93|files/MiniLauncher.exe
+FILE|MiniLauncher.exe|78a5f1242a34e1d733d1524b20702dcd4dab7d1288ab855eb57732aff7125db2|files/MiniLauncher.exe
 FILE|NineDragons_tab3.exe|b406a365191fa400c621b927fca1196b691d46e9fd4b7a2048ac949040648351|files/NineDragons_tab3.exe
 FILE|NineDragons_tab4.exe|b406a365191fa400c621b927fca1196b691d46e9fd4b7a2048ac949040648351|files/NineDragons_tab4.exe
 FILE|proxy_config.ini|7dd650e72285845a8d529596c12cf9a27c7d07d9a7b5bd828ff3a3cab30035cf|files/proxy_config.ini
