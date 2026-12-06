@@ -1,0 +1,18 @@
+HUONG DAN THIET LAP DONG BO GITHUB (CHỈ LÀM 1 LẦN DUY NHẤT)
+
+1. Tạo 1 repository Public miễn phí trên GitHub (ví dụ: https://github.com/TenBan/9d-patch).
+2. Mở CMD/PowerShell tại thư mục này (D:\SOFTWARE\GAMES\9D_PatchPublisher) và chạy đúng 3 lệnh:
+   git init -b main
+   git remote add origin https://github.com/TenBan/9d-patch.git
+   (Lần đầu chạy DongBoLenGitHub.bat, nếu chưa có git user thì đặt:
+    git config user.name "Admin"
+    git config user.email "admin@example.com")
+3. Chạy file DongBoLenGitHub.bat để tạo custom_manifest.txt và đẩy lên GitHub.
+4. Mở file D:\SOFTWARE\GAMES\9DBachLong_Clean\custom_update.ini và điền link raw vào dòng ManifestUrl=:
+   ManifestUrl=https://raw.githubusercontent.com/TenBan/9d-patch/main/custom_manifest.txt
+5. Copy 2 file (MiniLauncher.exe + custom_update.ini) sang các máy khác 1 lần duy nhất.
+
+TỪ LẦN SAU TRỞ ĐI:
+Mỗi khi bạn sửa game/launcher ở máy chính, chỉ cần bấm đúp DongBoLenGitHub.bat.
+Các máy khác mở MiniLauncher.exe lên là tự phát hiện bản mới và tự tải đúng file thay đổi!
+(Nếu muốn đồng bộ thêm file mới, chỉ cần thêm đường dẫn file đó vào publish_config.json).
