@@ -1,10 +1,11 @@
-VERSION=v4 (06/12 13:42)
-REV=4
+VERSION=v5 (08/12 15:51)
+REV=5
 # Format: FILE|RelativePath|SHA256|DownloadURL_Or_RelativePath
-FILE|MiniLauncher.exe|a9ecbce8c47e775e669f9291b9d8041e3155b5f8ca4a62f867e3e99ed75824b2|files/MiniLauncher.exe
+FILE|MiniLauncher.exe|16151329288a98e797f35f6ceafdef35ff564b04c0fd19772b0e23758db48bc3|files/MiniLauncher.exe
 FILE|NineDragons_tab3.exe|b406a365191fa400c621b927fca1196b691d46e9fd4b7a2048ac949040648351|files/NineDragons_tab3.exe
 FILE|NineDragons_tab4.exe|b406a365191fa400c621b927fca1196b691d46e9fd4b7a2048ac949040648351|files/NineDragons_tab4.exe
 FILE|proxy_config.ini|7dd650e72285845a8d529596c12cf9a27c7d07d9a7b5bd828ff3a3cab30035cf|files/proxy_config.ini
 FILE|DATA\texture\TR_VISUALEFFECT.XP.ultralight|0a17d58e2f1f469137dcc98e7bea6884beee064362d2d59d19e03fddba025c33|files/DATA/texture/TR_VISUALEFFECT.XP.ultralight
+FILE|DATA\texture\bh_grass_patch.xp.gz|9607d646bea37052fc5d4ab4f9140c2779be9d70046a7d0f6276f0005a287943|files/DATA/texture/bh_grass_patch.xp.gz
 FILE|VaoGame_BachLong.bat|89def085eacdc66db7449dca2393dfad844c541fb0f24e0414f30ead8a558216|files/VaoGame_BachLong.bat
 FILE|CapNhatPatch_BachLong.bat|eccd13acc8061727abb7e40d97876c173865e6ac23e25d7589ace63f95a8f8a4|files/CapNhatPatch_BachLong.bat
