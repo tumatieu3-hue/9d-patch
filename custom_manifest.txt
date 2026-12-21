@@ -1,7 +1,7 @@
-VERSION=v6 (21/12 14:47)
-REV=6
+VERSION=v7 (21/12 14:58)
+REV=7
 # Format: FILE|RelativePath|SHA256|DownloadURL_Or_RelativePath
-FILE|MiniLauncher.exe|4a7eb1bb742f2f56a757a5a3fe42db54d16ddb402b65abd4cf95928056763a91|files/MiniLauncher.exe
+FILE|MiniLauncher.exe|cdeb70eae1c5b221b1033658dd2614ff606cc6adf7b23454084b9f6034d79821|files/MiniLauncher.exe
 FILE|NineDragons_tab3.exe|b406a365191fa400c621b927fca1196b691d46e9fd4b7a2048ac949040648351|files/NineDragons_tab3.exe
 FILE|NineDragons_tab4.exe|b406a365191fa400c621b927fca1196b691d46e9fd4b7a2048ac949040648351|files/NineDragons_tab4.exe
 FILE|proxy_config.ini|7dd650e72285845a8d529596c12cf9a27c7d07d9a7b5bd828ff3a3cab30035cf|files/proxy_config.ini
